@@ -10,30 +10,46 @@
 <body>
     <p id="first">Enter the details</p>
     <form id="form">
-        <label for="Name">Name</label>
-        <input type="text" id="Name" required><br>
-        <label for="DOB">Date of birth</label>
-        <input type="date" id="DOB" required><br>
-        <label for="number">Mobile Number</label>
-        <input type="tel" id="number" required><br>
-        <label for="education">Highest Education</label>
-        <select id="education" name="education">
-            <option value="">Select</option>
-            <option value="10">10 th pass</option>
-            <option value="12">12 th pass</option>
-            <option value="grad">Graduate</option>
-            <option value="pg">Postgraduate</option>
-            <option value="phd">Phd</option>
-            <option value="dip">Diploma</option>
-        </select><br>
-        <label for="Institution">Institution Name</label>
-        <input type="text" id="Institution" required><br>
-        <label for="sk">Skills</label>
-        <input type="text" id="sk" required><br>
-        <label for="pro">Projects</label>
-        <input type="text" id="pro" required><br>
-        <label for="exp">Experience</label>
-        <input type="text" id="exp" minlength="100" required><br>
+        <div class="form">
+            <label for="Name">Name</label>
+            <input type="text" id="Name" required>
+        </div>
+        <div class="form">
+            <label for="DOB">Date of birth</label>
+            <input type="date" id="DOB" required>
+        </div>
+        <div class="form">
+            <label for="number">Mobile Number</label>
+            <input type="tel" id="number" required>
+        </div>
+        <div class="form">
+            <label for="education">Highest Education</label>
+            <select id="education" name="education">
+                <option value="">Select</option>
+                <option value="10">10 th pass</option>
+                <option value="12">12 th pass</option>
+                <option value="grad">Graduate</option>
+                <option value="pg">Postgraduate</option>
+                <option value="phd">Phd</option>
+                <option value="dip">Diploma</option>
+            </select>
+        </div>
+        <div class="form">
+            <label for="Institution">Institution Name</label>
+            <input type="text" id="Institution" required>
+        </div>
+        <div class="form">
+            <label for="sk">Skills</label>
+            <input type="text" id="sk" required>
+        </div>
+        <div class="form">
+            <label for="pro">Projects</label>
+            <input type="text" id="pro" required>
+        </div>
+        <div class="form">
+            <label for="exp">Experience</label>
+            <input type="text" id="exp" minlength="100" required>
+        </div>
         <button type="submit" id="sub">Submit</button>
         <button type="reset" id="reset">Reset</button>
     </form>
