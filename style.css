@@ -27,7 +27,3 @@ body {
     border-radius: 8px;
     cursor: pointer;
 }
-.form{
-    display: flex;
-  align-items: center;
-}
