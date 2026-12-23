@@ -8,7 +8,6 @@
     <title>Resume builder</title>
 </head>
 <body>
-    <p id="first">Enter the details</p>
     <form id="form">
         <div class="form">
             <label for="Name">Name</label>
@@ -21,6 +20,10 @@
         <div class="form">
             <label for="number">Mobile Number</label>
             <input type="tel" id="number" required>
+        </div>
+        <div class="form">
+            <label for="email">Email</label>
+            <input type="email" id="email" required>
         </div>
         <div class="form">
             <label for="education">Highest Education</label>
@@ -52,12 +55,21 @@
         </div>
         <button type="submit" id="sub">Submit</button>
         <button type="reset" id="reset">Reset</button>
+        <button type="button" onclick="window.print()" id="print">Print</button>
     </form>
-    <aside>
-        <p><b>Click to see the preview</b></p>
-        <button id="temp1">Template 1</button>
-        <button id="temp2">Template 2</button>
-        <div id="content"></div>
-    </aside>
+    <div id="resume">
+    <h1 data-from="Name"></h1>
+    <div><span data-from="email"></span> <span data-from="number"></span></div>
+    <p><b>Date of birth: </b><span data-from="DOB"></span></p>
+    <h3>Education</h3>
+    <p><span data-from="education"></span> <span data-from="Institution"></span></p>
+    <h3>Skills</h3>
+    <p data-from="sk"></p>
+    <h3>Projects</h3>
+    <p data-from="pro"></p>
+    <h3>Experience</h3>
+    <p data-from="exp"></p>
+</div>
+
 </body>
 </html>
